@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.env.local
+
+# Large model assets — run scripts/fetch-model.sh after clone
+# public/models/DeepFilterNet3_onnx.tar.gz
+# public/pkg/df_bg.wasm
